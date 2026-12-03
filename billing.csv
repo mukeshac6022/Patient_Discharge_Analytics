@@ -1,0 +1,7 @@
+admission_id,bill_amount,payment_status
+A001,1750.0,Paid
+A002,2300.0,Pending
+A003,1100.0,Paid
+A004,4200.0,Pending
+A005,850.0,Paid
+A006,500.0,Pending

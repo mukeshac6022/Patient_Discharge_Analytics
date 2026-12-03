@@ -1,0 +1,7 @@
+admission_id,patient_id,admission_date,discharge_date,department,status,total_treatment_cost,total_services,bill_amount,payment_status,length_of_stay
+A001,P001,2026-02-01,2026-02-04,Cardiology,Discharged,1750.0,3,1750.0,Paid,3.0
+A002,P002,2026-02-02,2026-02-06,Orthopedics,Discharged,2300.0,2,2300.0,Pending,4.0
+A003,P003,2026-02-03,2026-02-05,General Medicine,Discharged,1100.0,2,1100.0,Paid,2.0
+A004,P004,2026-02-05,2026-02-09,Cardiology,Discharged,4200.0,2,4200.0,Pending,4.0
+A005,P005,2026-02-07,2026-02-10,Pediatrics,Discharged,700.0,2,850.0,Paid,3.0
+A006,P006,2026-02-08,,General Medicine,Admitted,500.0,1,500.0,Pending,

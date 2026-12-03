@@ -1,0 +1,5 @@
+department,total_admissions,avg_length_of_stay,total_billing,total_treatment_cost
+Cardiology,2,3.5,5950.0,5950.0
+Pediatrics,1,3.0,850.0,700.0
+General Medicine,2,2.0,1600.0,1600.0
+Orthopedics,1,4.0,2300.0,2300.0

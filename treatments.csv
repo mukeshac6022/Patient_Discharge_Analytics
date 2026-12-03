@@ -1,0 +1,13 @@
+admission_id,service_type,treatment_cost
+A001,Consultation,500.0
+A001,Lab,800.0
+A001,Medication,450.0
+A002,Consultation,500.0
+A002,Imaging,1800.0
+A003,Consultation,500.0
+A003,Lab,600.0
+A004,Consultation,700.0
+A004,Procedure,3500.0
+A005,Consultation,400.0
+A005,Medication,300.0
+A006,Consultation,500.0

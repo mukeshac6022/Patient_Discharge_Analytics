@@ -1,0 +1,2 @@
+admission_id,patient_id,admission_date,discharge_date,department,status,total_treatment_cost,total_services,bill_amount,payment_status,length_of_stay,billing_difference,reconciliation_status
+A005,P005,2026-02-07,2026-02-10,Pediatrics,Discharged,700.0,2,850.0,Paid,3.0,150.0,Mismatch

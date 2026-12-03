@@ -1,0 +1,7 @@
+patient_id,admission_id,admission_date,discharge_date,department,status
+P001,A001,2026-02-01,2026-02-04,Cardiology,Discharged
+P002,A002,2026-02-02,2026-02-06,Orthopedics,Discharged
+P003,A003,2026-02-03,2026-02-05,General Medicine,Discharged
+P004,A004,2026-02-05,2026-02-09,Cardiology,Discharged
+P005,A005,2026-02-07,2026-02-10,Pediatrics,Discharged
+P006,A006,2026-02-08,,General Medicine,Admitted
